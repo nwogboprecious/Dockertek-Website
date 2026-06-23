@@ -1,0 +1,2 @@
+1. Open Folder in VS Code
+2. Double Clich "run_dockertek.bat"
